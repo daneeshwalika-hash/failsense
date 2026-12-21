@@ -43,8 +43,8 @@ official validation split.
   Magnússon, S., 2025, Version 3, Scania CV AB, https://doi.org/10.5878/bnh5-ka77), which is licensed under
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The model file is adapted material in the sense of
   that licence: it holds learned parameters (tree splits, imputation medians, category names), not rows of the
-  data. The authors and Scania CV AB do not endorse this model. The code of the project is MIT-licensed; the
-  dataset keeps its own licence.
+  data. The authors and Scania CV AB do not endorse this model. The code of the project is licensed under the
+  PolyForm Strict License 1.0.0 (see `LICENSE`); the dataset keeps its own licence.
 
 ## 4. Performance (official validation, 5,046 trucks, 136 positives)
 
