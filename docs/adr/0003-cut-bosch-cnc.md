@@ -31,7 +31,8 @@ SCANIA Component X.
 - **No `signals/` module and no `04_bosch_cnc` notebook in v1.0.** No Bosch data is downloaded, no
   data contract and no tests are written for it.
 - **Anomaly detection is evaluated on one dataset.** The claim "works across machines" is not made
-  in v1.0; the README lists the cross-machine test as future work.
+  in v1.0; this ADR keeps the cross-machine test as future work (the README listed it until
+  2026-12-21).
 - **Citation:** Tnani et al. (2022) stays out of the README "Data" section until the dataset is
   actually used. ADR 0001 keeps the original plan as history.
 - **`CLAUDE.md` still lists Bosch** (sections 4, 5 and 8, and the leakage rule "split by machine
